@@ -1,0 +1,39 @@
+Car Rental Management System - Requirements
+===========================================
+
+This is a C++ console project and does not require Python packages.
+
+Build Requirements
+------------------
+1. C++ Compiler:
+   - g++ (recommended >= 9) OR
+   - clang++ (recommended >= 10)
+
+2. C++ Standard:
+   - C++17 (minimum recommended for this project)
+
+3. Build Tools:
+   - make (optional)
+   - bash/zsh terminal (recommended)
+
+4. Operating System:
+   - Linux (primary environment)
+   - macOS / Windows (MinGW or equivalent toolchain)
+
+Runtime Requirements
+--------------------
+1. Write permission in the project directory (for `data.csv`).
+2. Terminal/console support for standard input/output.
+
+Compile Command
+---------------
+g++ -std=c++17 -O2 -Wall -Wextra -pedantic car-rental.cpp -o car-rental
+
+Run Command
+-----------
+./car-rental
+
+Notes
+-----
+- No external libraries are required.
+- No package manager dependencies are required.
